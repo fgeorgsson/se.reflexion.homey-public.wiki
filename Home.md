@@ -1,36 +1,38 @@
-# Sungrow
+# Supported devices
 
-## Multiple connections will fail
+## Sungrow
+
+### Multiple connections will fail
 
 If you have some other Homey app or other device that is also polling your Sungrow inverter the modbus server in the inverter will eventually stop responding. Use only one polling app/device.
 
-## Which ETH port to use?
+### Which ETH port to use?
 
 I have not had any trouble with fast refresh rates towards the datalogger (WIFI/ETH Stick). Connect Reflexion to the IP of the datalogger (not the back ETH port which has another IP-address). If you use the back ETH port please know that this port is known to stall or hang entirely after a couple of hours or days of use - you may not have this problem.
 
-## Export limit power max value
+### Export limit power max value
 The max value that the export control can be set to is the sum of "PV installed" and "Rated Power of third-party inverters". Set these values properly and you will be able to set export control max value to the max power of your main fuse/fuses.
 
-## Export Limit on/off
+### Export Limit on/off
 After multiple years Sungrow still require a physical full restart of the inverter for a change of export limit on/off to take effect. If you want to turn export limit on during negative spot prices this is not the switch you're looking for - instead set the Export Limit to 0 during negative rates. Set the Export Limit to the size of you main fuse/fuses during positive rates.
 
-## Export Limit Power
+### Export Limit Power
 This is the value that you want to modify for export control.
 
 
-## Deye
+### Deye
 
 Support will be added soon.
 
-## Sigenergy
+### Sigenergy
 
 Support will be added soon.
 
-## Solis
+### Solis
 
 Support will be added soon.
 
-## Garo GLB
+### Garo GLB
 
 Support will be added soon.
 
