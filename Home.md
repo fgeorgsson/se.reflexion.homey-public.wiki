@@ -2,7 +2,18 @@
 
 ## Sungrow
 
-### Multiple connections will fail
+### Add device
+
+The Homey App will scan the IP-range from x.y.z.1 to x.y.z.254 automatically where x.y.z is the same sub net as Homey is on.
+If your inverter is not on such an IP-adress it can currently not be added.
+
+Support will eventually be added to set the IP-address manually.
+
+### Repair device
+
+Repair request will run the same auto detect sequency as Add device and will reconnect the correct device using the serial number.
+
+### Multiple polling connections will fail
 
 If you have some other Homey app or other device that is also polling your Sungrow inverter the modbus server in the inverter will eventually stop responding. Use only one polling app/device.
 
@@ -23,18 +34,25 @@ This is the value that you want to modify for export control.
 
 Support will be added soon.
 
+I recommend to use a Waveshare RS485 to ETH device.
+
 ## Sigenergy
 
 Support will be added soon.
+
+Modbus TCP.
 
 ## Solis
 
 Support will be added soon.
 
+Modbus TCP.
+
 ## Garo GLB
 
 Support will be added soon.
 
+Local HTTP.
 
 # EMS with AI control
 
