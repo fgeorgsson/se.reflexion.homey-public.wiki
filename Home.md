@@ -19,22 +19,22 @@ After multiple years Sungrow still require a physical full restart of the invert
 ### Export Limit Power
 This is the value that you want to modify for export control.
 
-
-### Deye
-
-Support will be added soon.
-
-### Sigenergy
+## Deye
 
 Support will be added soon.
 
-### Solis
+## Sigenergy
 
 Support will be added soon.
 
-### Garo GLB
+## Solis
 
 Support will be added soon.
+
+## Garo GLB
+
+Support will be added soon.
+
 
 # EMS with AI control
 
