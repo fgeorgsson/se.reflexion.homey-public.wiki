@@ -9,7 +9,7 @@ If your inverter is not on such an IP-adress it can currently not be added by au
 
 You can then add the device by entering the IP adress manually.
 
-<img width="916" height="1459" alt="image" src="https://github.com/user-attachments/assets/20062ceb-5926-4981-82c2-7313ea532da3" />
+<img width="458" height="729" alt="image" src="https://github.com/user-attachments/assets/20062ceb-5926-4981-82c2-7313ea532da3" />
 
 I recommend making the IP-address static in your DHCP server/router.
 
