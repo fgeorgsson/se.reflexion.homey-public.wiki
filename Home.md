@@ -4,10 +4,14 @@
 
 ### Add device
 
-The Homey App will scan the IP-range from x.y.z.1 to x.y.z.254 automatically where x.y.z is the same sub net as Homey is on.
-If your inverter is not on such an IP-adress it can currently not be added.
+The Homey App will scan a /24 IP-range from x.y.z.1 to x.y.z.254 automatically where x.y.z is the same as Homey is on.
+If your inverter is not on such an IP-adress it can currently not be added by auto detection.
 
-Support will eventually be added to set the IP-address manually.
+You can then add the device by entering the IP adress manually.
+
+<img width="916" height="1459" alt="image" src="https://github.com/user-attachments/assets/20062ceb-5926-4981-82c2-7313ea532da3" />
+
+I recommend making the IP-address static in your DHCP server/router.
 
 ### Repair device
 
@@ -19,7 +23,7 @@ If you have some other Homey app or other device that is also polling your Sungr
 
 ### Which ETH port to use?
 
-I have not had any trouble with fast refresh rates towards the datalogger (WIFI/ETH Stick). Connect Reflexion to the IP of the datalogger (not the back ETH port which has another IP-address). If you use the back ETH port please know that this port is known to stall or hang entirely after a couple of hours or days of use - you may not have this problem.
+I have not had any trouble with fast refresh rates towards the datalogger (WIFI/ETH Stick). Connect Reflexion to the IP of the datalogger (not the back ETH port which has another IP-address). If you use the back ETH port please know that this port has been known to stall or hang entirely after a couple of hours or days of use - you may not have this problem. The back ETH port responds significantly faster and can update all important sensors within 1-2 seconds. The datalogger requires 3-5 seconds.
 
 ### Export limit power max value
 The max value that the export control can be set to is the sum of "PV installed" and "Rated Power of third-party inverters". Set these values properly and you will be able to set export control max value to the max power of your main fuse/fuses.
